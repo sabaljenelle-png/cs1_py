@@ -147,4 +147,4 @@ These source files, tests, interface and draft documentation were produced with 
 
 ## 17. Contributors
 
-**Pending — different group.** The requesting user is not a member. Fill [docs/GROUP-MEMBERS.txt](docs/GROUP-MEMBERS.txt) after the actual group names and GitHub usernames are provided. Record real tasks, commits, pull requests and reviews only after those actions occur. See [presentation outline](docs/PRESENTATION.md) for a rehearsal guide; explain the implementation in your own 
+**Pending — different group.** The requesting user is not a member. Fill [docs/GROUP-MEMBERS.txt](docs/GROUP-MEMBERS.txt) after the actual group names and GitHub usernames are provided. Record real tasks, commits, pull requests and reviews only after those actions occur. See [presentation outline](docs/PRESENTATION.md) for a rehearsal guide; explain the implementation in your own words 
